@@ -1,0 +1,20 @@
+title: PHZ Player Guide
+description: How to use the mods we made for our Project Zomboid server.
+baseurl: "/PHZomboid-Docs"
+url: "https://noopectro.github.io"
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+footer_content: "Made by the PHZ server team for our players. Project Zomboid is made by The Indie Stone; this site is not linked to them."
+
+exclude:
+  - README.md
